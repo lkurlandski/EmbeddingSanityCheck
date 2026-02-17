@@ -16,6 +16,7 @@ from tqdm import tqdm
 
 parser = ArgumentParser()
 parser.add_argument("outdir", type=Path, default=Path("./tmp"))
+parser.add_argument("--tqdm", action="store_true")
 parser.add_argument("--verbose", action="store_true")
 args = parser.parse_args()
 
@@ -72,7 +73,7 @@ optimizer = torch.optim.AdamW(model.parameters())
 
 
 with profile(activities=[ProfilerActivity.CPU, ProfilerActivity.CUDA], acc_events=True) as prof:
-    for i in tqdm(range(N), total=N, ascii=True, leave=False):
+    for i in tqdm(range(N), total=N, ascii=True, leave=False, disable=not args.tqdm):
         x = torch.multinomial(weight, B * T, replacement=True).view(B, T).to(torch.int64)
         y = (torch.mean(x.float(), dim=1) > (V / 2)).to(torch.int64)
         z = model(x)
