@@ -1,0 +1,60 @@
+{"python": "3.10", "torch": "2.10.0", "cuda": "126"}
+{"forw-cpu": 128, "forw-gpu": 4613, "back-cpu": 8847, "back-gpu": 12847}
+{"python": "3.10", "torch": "2.10.0", "cuda": "128"}
+{"forw-cpu": 130, "forw-gpu": 4544, "back-cpu": 8810, "back-gpu": 12868}
+{"python": "3.10", "torch": "2.10.0", "cuda": "130"}
+{"forw-cpu": 135, "forw-gpu": 4509, "back-cpu": 8739, "back-gpu": 12845}
+{"python": "3.13", "torch": "2.10.0", "cuda": "126"}
+{"forw-cpu": 147, "forw-gpu": 4544, "back-cpu": 8453, "back-gpu": 12813}
+{"python": "3.13", "torch": "2.10.0", "cuda": "128"}
+{"forw-cpu": 138, "forw-gpu": 4544, "back-cpu": 8880, "back-gpu": 12806}
+{"python": "3.13", "torch": "2.10.0", "cuda": "130"}
+{"forw-cpu": 133, "forw-gpu": 4544, "back-cpu": 8858, "back-gpu": 12846}
+{"python": "3.10", "torch": "2.9.1", "cuda": "126"}
+{"forw-cpu": 202, "forw-gpu": 4544, "back-cpu": 8683, "back-gpu": 12748}
+{"python": "3.10", "torch": "2.9.1", "cuda": "128"}
+{"forw-cpu": 142, "forw-gpu": 4544, "back-cpu": 8656, "back-gpu": 12731}
+{"python": "3.10", "torch": "2.9.1", "cuda": "130"}
+{"forw-cpu": 160, "forw-gpu": 0, "back-cpu": 8488, "back-gpu": 0}
+{"python": "3.13", "torch": "2.9.1", "cuda": "126"}
+{"forw-cpu": 188, "forw-gpu": 4544, "back-cpu": 8833, "back-gpu": 12745}
+{"python": "3.13", "torch": "2.9.1", "cuda": "128"}
+{"forw-cpu": 132, "forw-gpu": 4683, "back-cpu": 8790, "back-gpu": 12737}
+{"python": "3.13", "torch": "2.9.1", "cuda": "130"}
+{"forw-cpu": 160, "forw-gpu": 0, "back-cpu": 8627, "back-gpu": 0}
+{"python": "3.10", "torch": "2.8.0", "cuda": "126"}
+{"forw-cpu": 139, "forw-gpu": 4613, "back-cpu": 8640, "back-gpu": 12735}
+{"python": "3.10", "torch": "2.8.0", "cuda": "128"}
+{"forw-cpu": 137, "forw-gpu": 4544, "back-cpu": 8774, "back-gpu": 12763}
+{"python": "3.10", "torch": "2.8.0", "cuda": "129"}
+{"forw-cpu": 135, "forw-gpu": 4544, "back-cpu": 8807, "back-gpu": 12760}
+{"python": "3.13", "torch": "2.8.0", "cuda": "126"}
+{"forw-cpu": 140, "forw-gpu": 4544, "back-cpu": 8767, "back-gpu": 12776}
+{"python": "3.13", "torch": "2.8.0", "cuda": "128"}
+{"forw-cpu": 137, "forw-gpu": 4544, "back-cpu": 8767, "back-gpu": 12737}
+{"python": "3.13", "torch": "2.8.0", "cuda": "129"}
+{"forw-cpu": 128, "forw-gpu": 4683, "back-cpu": 8935, "back-gpu": 12764}
+{"python": "3.10", "torch": "2.7.1", "cuda": "118"}
+{"forw-cpu": 359, "forw-gpu": 662, "back-cpu": 10891, "back-gpu": 12799}
+{"python": "3.10", "torch": "2.7.1", "cuda": "126"}
+{"forw-cpu": 392, "forw-gpu": 700, "back-cpu": 8981, "back-gpu": 12767}
+{"python": "3.10", "torch": "2.7.1", "cuda": "128"}
+{"forw-cpu": 368, "forw-gpu": 694, "back-cpu": 8944, "back-gpu": 12750}
+{"python": "3.13", "torch": "2.7.1", "cuda": "118"}
+{"forw-cpu": 370, "forw-gpu": 660, "back-cpu": 10981, "back-gpu": 12804}
+{"python": "3.13", "torch": "2.7.1", "cuda": "126"}
+{"forw-cpu": 368, "forw-gpu": 700, "back-cpu": 8832, "back-gpu": 12726}
+{"python": "3.13", "torch": "2.7.1", "cuda": "128"}
+{"forw-cpu": 405, "forw-gpu": 700, "back-cpu": 8760, "back-gpu": 12739}
+{"python": "3.10", "torch": "2.6.0", "cuda": "118"}
+{"forw-cpu": 333, "forw-gpu": 661, "back-cpu": 10977, "back-gpu": 12843}
+{"python": "3.10", "torch": "2.6.0", "cuda": "124"}
+{"forw-cpu": 415, "forw-gpu": 700, "back-cpu": 8899, "back-gpu": 12746}
+{"python": "3.10", "torch": "2.6.0", "cuda": "126"}
+{"forw-cpu": 382, "forw-gpu": 696, "back-cpu": 8976, "back-gpu": 12785}
+{"python": "3.13", "torch": "2.6.0", "cuda": "118"}
+{"forw-cpu": 363, "forw-gpu": 662, "back-cpu": 10980, "back-gpu": 12825}
+{"python": "3.13", "torch": "2.6.0", "cuda": "124"}
+{"forw-cpu": 394, "forw-gpu": 690, "back-cpu": 8865, "back-gpu": 12780}
+{"python": "3.13", "torch": "2.6.0", "cuda": "126"}
+{"forw-cpu": 385, "forw-gpu": 706, "back-cpu": 8950, "back-gpu": 12748}
