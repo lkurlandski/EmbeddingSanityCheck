@@ -24,6 +24,9 @@ outdir = Path(args.outdir)
 outdir.mkdir(exist_ok=True)
 
 
+UNIFORM = False
+
+
 V = 256      # vocabulary size
 E = 8        # embedding dimension
 B = 8        # batch size
@@ -74,7 +77,10 @@ optimizer = torch.optim.AdamW(model.parameters())
 
 with profile(activities=[ProfilerActivity.CPU, ProfilerActivity.CUDA], acc_events=True) as prof:
     for i in tqdm(range(N), total=N, ascii=True, leave=False, disable=not args.tqdm):
-        x = torch.multinomial(weight, B * T, replacement=True).view(B, T).to(torch.int64)
+        if UNIFORM:
+            x = torch.randint(0, V, (B, T), dtype=torch.int64, device=device)
+        else:
+            x = torch.multinomial(weight, B * T, replacement=True).view(B, T).to(torch.int64)
         y = (torch.mean(x.float(), dim=1) > (V / 2)).to(torch.int64)
         z = model(x)
         loss: Tensor = loss_fn(z, y)
